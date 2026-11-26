@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Car Configurator PRO - Customize your dream car, choose colors, wheels and equipment, and see the final price in real time."
+    />
+
+    <!-- ========================================== -->
+    <!-- GOOGLE FONTS -->
+    <!-- ========================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- ========================================== -->
+    <!-- LUCIDE ICONS -->
+    <!-- ========================================== -->
+
+    <script
+      src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"
+      defer
+    ></script>
+    <script src="script.js" defer></script>
+    <title>Car Configurator | Build Your Dream Car</title>
+  </head>
+  <body>
+    <div class="app-wrapper">
+      <!-- ========================================== -->
+      <!-- HEADER -->
+      <!-- ========================================== -->
+
+      <header class="header">
+        <div class="header-container">
+          <a href="#" class="logo">
+            <i data-lucide="car-front"></i>
+            <span>Car Configurator <strong>PRO</strong></span>
+          </a>
+
+          <nav class="nav">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#configurator" class="nav-link active">Configurator</a>
+            <a href="#gallery" class="nav-link">Gallery</a>
+            <a href="#about" class="nav-link">About</a>
+          </nav>
+
+          <button
+            type="button"
+            class="favorite-btn"
+            id="favoriteBtn"
+            aria-label="Favorites"
+          >
+            <i data-lucide="heart"></i>
+          </button>
+        </div>
+      </header>
+
+      <!-- ========================================== -->
+      <!-- MAIN CONTENT -->
+      <!-- ========================================== -->
+
+      <main class="main-content">
+        <!-- ========================================== -->
+        <!-- CAR SHOWCASE -->
+        <!-- ========================================== -->
+
+        <section class="car-showcase">
+          <div class="showcase-content">
+            <span>Configure your dream car</span>
+            <h1>Car Configurator <span>PRO</span></h1>
+            <p>
+              Customize your perfect car. Choose the color, wheels, equipment
+              and see the final price in real time.
+            </p>
+          </div>
+
+          <div class="car-preview-box">
+            <img
+              src="assets/bmw-m4-purple-black.png"
+              alt="BMW M4 Competition - Purple with black wheels "
+              class="car-preview-image"
+              id="carPreviewImage"
+            />
+          </div>
+
+          <div class="showcase-stats">
+            <div class="showcase-stat">
+              <div class="showcase-icon">
+                <i data-lucide="zap"></i>
+              </div>
+
+              <div class="showcase-stat-content">
+                <p id="showcasePowerValue">530 hp</p>
+                <span>Power</span>
+              </div>
+            </div>
+
+            <div class="showcase-stat">
+              <div class="showcase-icon">
+                <i data-lucide="gauge"></i>
+              </div>
+
+              <div class="showcase-stat-content">
+                <p id="showcaseAccelerationValue">3.5 s</p>
+                <span>0-100km/h</span>
+              </div>
+            </div>
+
+            <div class="showcase-stat">
+              <div class="showcase-icon">
+                <i data-lucide="timer"></i>
+              </div>
+
+              <div class="showcase-stat-content">
+                <p id="showcaseTopSpeedValue">290 km/h</p>
+                <span>Top Speed</span>
+              </div>
+            </div>
+
+            <div class="showcase-stat">
+              <div class="showcase-icon">
+                <i data-lucide="settings-2"></i>
+              </div>
+
+              <div class="showcase-stat-content">
+                <p id="showcaseAwdValue">AWD</p>
+                <span>Drivetrain</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- CONFIGURATOR PANEL -->
+        <!-- ========================================== -->
+
+        <aside class="configurator-panel">
+          <!-- ========================================== -->
+          <!-- CAR MODEL -->
+          <!-- ========================================== -->
+
+          <div class="car-model-section">
+            <div class="car-model-header">
+              <i data-lucide="car-front"></i>
+              <p>Car Model</p>
+            </div>
+
+            <select id="carSelect">
+              <option value="bmw">BMW M4 Competition</option>
+              <option value="audi">Audi RS7</option>
+            </select>
+          </div>
+
+          <!-- ========================================== -->
+          <!-- PAINT COLOR -->
+          <!-- ========================================== -->
+
+          <div class="paint-color-section">
+            <div class="paint-color-header">
+              <i data-lucide="palette"></i>
+              <p>Paint Color</p>
+            </div>
+
+            <div class="paint-color-options">
+              <button
+                type="button"
+                class="color-option active"
+                data-color="purple"
+                style="--swatch-color: #7928b5"
+                aria-label="Purple"
+              ></button>
+
+              <button
+                type="button"
+                class="color-option"
+                data-color="white"
+                style="--swatch-color: #f4f3f7"
+                aria-label="White"
+              ></button>
+
+              <button
+                type="button"
+                class="color-option"
+                data-color="blue"
+                style="--swatch-color: #1455d9"
+                aria-label="Blue"
+              ></button>
+            </div>
+          </div>
+
+          <!-- ========================================== -->
+          <!-- WHEELS -->
+          <!-- ========================================== -->
+
+          <div class="wheels-section">
+            <div class="wheels-header">
+              <i data-lucide="disc-3"></i>
+              <p>Wheels</p>
+            </div>
+
+            <div class="wheels-options">
+              <button
+                type="button"
+                class="wheel-option active"
+                data-wheel="black"
+                aria-pressed="true"
+              >
+                <span class="wheel-preview wheel-black">
+                  <i data-lucide="disc-3"></i>
+                </span>
+                <span>Black Wheels</span>
+              </button>
+
+              <button
+                type="button"
+                class="wheel-option"
+                data-wheel="gold"
+                aria-pressed="false"
+              >
+                <span class="wheel-preview wheel-gold">
+                  <i data-lucide="disc-3"></i>
+                </span>
+                <span>Gold Wheels</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- ========================================== -->
+          <!-- EQUIPMENT -->
+          <!-- ========================================== -->
+
+          <div class="equipment-section">
+            <div class="equipment-header">
+              <i data-lucide="settings"></i>
+              <p>Equipment</p>
+            </div>
+
+            <div class="equipment-options">
+              <label class="equipment-option">
+                <div class="equipment-info">
+                  <span class="equipment-name">Premium Sound System</span>
+                  <span class="equipment-price">+ €1,500</span>
+                </div>
+
+                <input
+                  type="checkbox"
+                  class="equipment-checkbox"
+                  value="sound"
+                />
+              </label>
+
+              <label class="equipment-option">
+                <div class="equipment-info">
+                  <span class="equipment-name">Carbon Fiber Package</span>
+                  <span class="equipment-price">+ €3,200</span>
+                </div>
+
+                <input
+                  type="checkbox"
+                  class="equipment-checkbox"
+                  value="carbon"
+                />
+              </label>
+
+              <label class="equipment-option">
+                <div class="equipment-info">
+                  <span class="equipment-name">Sport Exhaust System</span>
+                  <span class="equipment-price">+ €2,800</span>
+                </div>
+
+                <input
+                  type="checkbox"
+                  class="equipment-checkbox"
+                  value="exhaust"
+                />
+              </label>
+            </div>
+          </div>
+
+          <!-- ========================================== -->
+          <!-- TOTAL PRICE -->
+          <!-- ========================================== -->
+
+          <div class="total-price-section">
+            <div class="total-price-info">
+              <p>Total Price</p>
+              <span id="totalPriceValue">€93,500</span>
+            </div>
+
+            <button type="button" class="checkout-btn" id="checkoutBtn">
+              <i data-lucide="shopping-cart"></i>
+              <span>Continue to Checkout</span>
+              <i data-lucide="chevron-right"></i>
+            </button>
+          </div>
+        </aside>
+      </main>
+
+      <!-- ========================================== -->
+      <!-- CHECKOUT MODAL -->
+      <!-- ========================================== -->
+
+      <div class="checkout-overlay" id="checkoutOverlay">
+        <div
+          class="checkout-modal"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="modalTitle"
+        >
+          <button
+            type="button"
+            class="modal-close-btn"
+            id="modalCloseBtn"
+            aria-label="Close modal"
+          >
+            <i data-lucide="x"></i>
+          </button>
+
+          <div class="modal-header">
+            <span>YOUR DREAM CAR</span>
+            <h2 id="modalTitle">Configuration Summary</h2>
+            <p>Review your selected configuration.</p>
+          </div>
+
+          <div class="modal-car-preview">
+            <img src="" alt="" id="modalCarImage" />
+          </div>
+
+          <div class="modal-details">
+            <div class="modal-detail">
+              <span>Car Model</span>
+              <strong id="modalCarName"></strong>
+            </div>
+
+            <div class="modal-detail">
+              <span>Paint Color</span>
+              <strong id="modalColor"></strong>
+            </div>
+
+            <div class="modal-detail">
+              <span>Wheels</span>
+              <strong id="modalWheels"></strong>
+            </div>
+
+            <div class="modal-equipment">
+              <span>Selected Equipment</span>
+              <ul id="modalEquipmentList"></ul>
+            </div>
+          </div>
+
+          <div class="modal-total">
+            <span>Total Price</span>
+            <strong id="modalTotalPrice"></strong>
+          </div>
+
+          <button type="button" class="modal-cancel-btn" id="modalCancelBtn">
+            Cancel
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -8,7 +8,7 @@ The project features a premium dark-purple interface, dynamic car previews, resp
 
 ## 🌐 Live Demo
 
-🚀 **[View Live Demo]()**
+🚀 **[View Live Demo](https://johnyisbackk.github.io/js-car-configurator/)**
 
 ## 📸 Preview
 
